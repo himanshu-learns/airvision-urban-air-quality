@@ -573,9 +573,29 @@ We want to explore how intelligent systems can help transform complex sensor mea
 
 ## 📄 License
 
-Choose and add an appropriate open-source license before distributing this project.
+The AIRVISION source code is licensed under the MIT License.
 
-Please also review the original UCI dataset usage and attribution terms before redistributing the dataset or using it commercially.
+You are free to use, modify, and distribute the original project code
+subject to the terms and conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+### Dataset Attribution
+
+This project uses the UCI Air Quality dataset.
+
+Original dataset:
+- Creator: Saverio Vito
+- Year: 2008
+- Source: UCI Machine Learning Repository
+- DOI: https://doi.org/10.24432/C59K5F
+- Dataset License: CC BY 4.0
+
+The exported machine learning model was trained using this
+historical dataset. Refer to the original dataset source and
+applicable license when using or redistributing it.
+
+Third-party libraries and assets retain their respective licenses.
 
 ---
 
