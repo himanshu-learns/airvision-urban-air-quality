@@ -1,0 +1,6 @@
+{
+  "name": "AIRVISION — Urban Air Quality Intelligence",
+  "description": "Cinematic scientific research interface for urban air quality intelligence, UCI historical dataset analytics, and FastAPI-ready Benzene (C6H6) prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
